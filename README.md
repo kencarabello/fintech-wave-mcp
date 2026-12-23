@@ -21,7 +21,7 @@ Drop this configuration into **Claude Desktop**, **Cursor**, **Windsurf**, or an
 
 ## Verify Pre-Payment Guarantees (`402` Challenge)
 
-Before an agent spends a cent, `POST https://fintechwave.ai` returns machine-readable metadata inside the x402 payment challenge:
+Before an agent spends a cent, `POST https://fintechwave.ai/mcp` returns machine-readable metadata inside the x402 payment challenge:
 
 - **`accepts`**: Exact per-call quote, asset contract/issuer, and destination address.
 - **`freshness`**: Data cadence (`max_age_ms`, `poll_ms`, `fetched_at`, `staleness_ms`).
