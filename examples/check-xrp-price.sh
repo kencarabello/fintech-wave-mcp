@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Inspects the pre-payment x402 challenge (quote, freshness TTL, spend_cap, and receipt path)
-curl -sS -X POST 'https://fintechwave.ai' \
+curl -sS -X POST 'https://fintechwave.ai/mcp' \
   -H 'Content-Type: application/json' \
   -H 'Accept: application/json, text/event-stream' \
   --data '{
