@@ -13,7 +13,7 @@ Drop this configuration into **Claude Desktop**, **Cursor**, **Windsurf**, or an
   "mcpServers": {
     "fintech-wave": {
       "type": "http",
-      "url": "https://fintechwave.ai"
+      "url": "https://fintechwave.ai/mcp"
     }
   }
 }
