@@ -9,7 +9,7 @@ Use this skill whenever the user asks to fetch live market prices, Treasury yiel
 
 ## 1. Connection Endpoint
 
-- **MCP HTTP Endpoint:** `https://fintechwave.ai`
+- **MCP HTTP Endpoint:** `https://fintechwave.ai/mcp`
 - **Supported Settlement Rails:** USDC on Base, USDC on Stellar, and RLUSD on XRPL (`xrpl:0`).
 
 ## 2. Pre-Payment Guardrails (Mandatory)
